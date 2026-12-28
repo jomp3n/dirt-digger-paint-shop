@@ -28,14 +28,14 @@ Do you own a brand and have a question about this page? Open an issue here on Gi
 
 ## Put it in the game
 
-> **Rags to Riches: be careful for now.** The game says paint mods are allowed there, but we have seen a run get marked as modded and stop earning achievements and XP. Until this is cleared up, do not use paint mods on a run where that matters to you.
-
 1. In Dirt Digger, open **Settings > General** and turn on **MODS (BETA)**.
 2. Go to **MODS & MAPS > Installed** and press **MODS FOLDER**. Put the zip file there. Do not unzip it.
 3. Press **RELOAD** and switch the mod on.
 4. Rags to Riches: choose **PAINT** at the machine dealer. Sandbox: pause, **Demo Vehicles**, pick the machine, **PAINT**.
 
 Paint is free. A Sandbox or Custom site is marked MODDED for good, so try it on a new one.
+
+Paint mods are allowed in Rags to Riches, and you still earn achievements and XP. Update the game to 0.5.26 or newer first: a bug in some older versions could mark a run as modded.
 
 If the game says NOT USED, open the console and type `gp.mods.paint 1`.
 
