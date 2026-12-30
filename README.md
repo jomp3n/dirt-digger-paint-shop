@@ -39,6 +39,13 @@ Paint mods are allowed in Rags to Riches, and you still earn achievements and XP
 
 If the game says NOT USED, open the console and type `gp.mods.paint 1`.
 
+## Paint or logo not showing?
+
+- **The paint is not in the list on an old save.** On a Custom site, open the pause menu, go to **RULES** and set **Mods** to **On**. In Rags to Riches you can only paint machines you own.
+- **A machine lost its paint.** The game remembers which mod the paint came from. Keep that mod in the folder and switched on. If you made a new mod instead of changing the old one, choose **PAINT** on the machine again.
+- **The colours work, but not the logo.** Look at the list **Machines this paint is for**. Machines marked **colour only** have no logo in the file. The 24 other machines never get logos. Then update the game, because older versions show fewer logos.
+- **Still not working?** Open an [Issue on GitHub](https://github.com/jomp3n/dirt-digger-paint-shop/issues). Tell us the machine, the kind of site (Rags to Riches, Custom or Sandbox) and the game version, and add your zip file.
+
 ## Machines
 
 Colours, logos, text and decals:
