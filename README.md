@@ -42,6 +42,7 @@ If the game says NOT USED, open the console and type `gp.mods.paint 1`.
 ## Paint or logo not showing?
 
 - **The paint is not in the list on an old save.** On a Custom site, open the pause menu, go to **RULES** and set **Mods** to **On**. In Rags to Riches you can only paint machines you own.
+- **Only one of my mods works.** Two files with the same ID count as one mod in the game. Press **Download as a separate mod** under **Download**, or put all your paints in one mod.
 - **A machine lost its paint.** The game remembers which mod the paint came from. Keep that mod in the folder and switched on. If you made a new mod instead of changing the old one, choose **PAINT** on the machine again.
 - **The colours work, but not the logo.** Look at the list **Machines this paint is for**. Machines marked **colour only** have no logo in the file. The 24 other machines never get logos. Then update the game, because older versions show fewer logos.
 - **Still not working?** Open an [Issue on GitHub](https://github.com/jomp3n/dirt-digger-paint-shop/issues). Tell us the machine, the kind of site (Rags to Riches, Custom or Sandbox) and the game version, and add your zip file.
@@ -67,6 +68,12 @@ More machines may get logos later. **Is a machine you want missing? Open an [Iss
 You can make more than one paint for the same machine, for example one dump truck for dirt and one for tailings. Press **Copy** under **My paints**, change the colour or text, and give it a name. All your paints go in one mod file.
 
 Check **Machines this paint is for** before you download. A paint only shows up in the game on the machines that are ticked.
+
+## Several mods at the same time
+
+**Download mod** always updates the same mod, so the game shows only the newest file. To use two mods at the same time, give the second one a new mod name and press **Download as a separate mod**, or press **Start a new mod** and make it from the beginning.
+
+To change an older mod later, press **Start a new mod** and then **Open a mod**.
 
 ## Mod picture
 
