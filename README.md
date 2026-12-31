@@ -10,7 +10,7 @@ Pick colours, add your own logo, text and decals and download a finished paint m
 
 1. Choose the kind of machine at the top, then the machine.
 2. Pick a ready colour, or choose your own.
-3. Press **Add logo**, **Add text** or **Add decal**. There are 25 decals: stripes, warning signs and symbols. Drag it on the machine to move it. Drag the square to resize it and the circle to turn it.
+3. Press **Add logo**, **Add text** or **Add decal**. There are 25 decals: stripes, warning signs and symbols. Text has 28 fonts to choose from. Drag it on the machine to move it. Drag the square to resize it and the circle to turn it.
 4. Press **Download mod**.
 
 The page tells you if something is in a place where the game will not show all of it.
@@ -110,3 +110,5 @@ Everything happens in your own browser. Nothing is uploaded. The mod file also h
 ## Credits
 
 This is a fan tool. It is not made by Zirtola Games and not connected to any machine maker. The machine pictures are drawn from the game's own machine models, which belong to Zirtola Games.
+
+The built-in fonts come from Google Fonts and have open licences. See [FONT-LICENSES.txt](FONT-LICENSES.txt).
